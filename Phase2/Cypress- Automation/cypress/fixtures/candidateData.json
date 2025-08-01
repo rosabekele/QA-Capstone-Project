@@ -1,0 +1,52 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@example.com",
+    "resume": "files/sample_resume.pdf",
+    "valid": true
+  },  
+  
+  {
+    "firstName": "",
+    "lastName": "Smith",
+    "email": "invalid@example.com",
+    "resume": "",
+    "valid": false
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "email": "invalid-email-format",
+    "resume": "files/sample_resume.pdf",
+    "valid": false
+  },
+  {
+    "firstName": "Michael",
+    "lastName": "",
+    "email": "michael@test.com",
+    "resume": "files/sample_resume.pdf",
+    "valid": false
+  },
+  {
+    "firstName": "Ava",
+    "lastName": "Smith",
+    "email": "ava.smith@example.com",
+    "resume": "",
+    "valid": false
+  },
+  {
+    "firstName": "Lucas",
+    "lastName": "Taylor",
+    "email": "lucas.taylor@example.com",
+    "resume": "files/sample_resume.pdf",
+    "valid": true
+  },
+  {
+    "firstName": "Duplicate",
+    "lastName": "Email",
+    "email": "john.doe@example.com",
+    "resume": "files/sample_resume.pdf",
+    "valid": false
+  }
+]

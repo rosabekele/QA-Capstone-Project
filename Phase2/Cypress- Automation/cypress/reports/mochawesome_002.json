@@ -1,0 +1,162 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-07-30T09:07:33.939Z",
+    "end": "2025-07-30T09:07:49.064Z",
+    "duration": 15125,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "604f496b-1b8f-4590-982a-9b966a6d1525",
+      "title": "",
+      "fullFile": "cypress/e2e/login.cy.js",
+      "file": "cypress/e2e/login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "0c9d38ff-be16-4f8b-9d6b-5da93235720d",
+          "title": "Login Module - OrangeHRM",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login Test Case 1: Admin | admin123",
+              "fullTitle": "Login Module - OrangeHRM Login Test Case 1: Admin | admin123",
+              "timedOut": null,
+              "duration": 7046,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "if (data.username) {\n  _LoginPage.default.enterUsername(data.username);\n}\nif (data.password) {\n  _LoginPage.default.enterPassword(data.password);\n}\n_LoginPage.default.clickLogin();\nif (data.valid) {\n  cy.url().should(\"include\", \"/dashboard\");\n} else {\n  if (data.username === \"\" && data.password === \"\") {\n    // No error message appears — just confirm login didn't work\n    cy.url().should(\"include\", \"/auth/login\");\n  } else {\n    _LoginPage.default.getErrorMessage().should(\"contain\", \"Invalid credentials\");\n  }\n}",
+              "err": {},
+              "uuid": "63d5227b-4d9b-4aae-ad15-7faed9763f15",
+              "parentUUID": "0c9d38ff-be16-4f8b-9d6b-5da93235720d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login Test Case 2: wronguser | wrongpass",
+              "fullTitle": "Login Module - OrangeHRM Login Test Case 2: wronguser | wrongpass",
+              "timedOut": null,
+              "duration": 3841,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "if (data.username) {\n  _LoginPage.default.enterUsername(data.username);\n}\nif (data.password) {\n  _LoginPage.default.enterPassword(data.password);\n}\n_LoginPage.default.clickLogin();\nif (data.valid) {\n  cy.url().should(\"include\", \"/dashboard\");\n} else {\n  if (data.username === \"\" && data.password === \"\") {\n    // No error message appears — just confirm login didn't work\n    cy.url().should(\"include\", \"/auth/login\");\n  } else {\n    _LoginPage.default.getErrorMessage().should(\"contain\", \"Invalid credentials\");\n  }\n}",
+              "err": {},
+              "uuid": "a6638ab2-8927-4e81-a4e8-c05e4472b561",
+              "parentUUID": "0c9d38ff-be16-4f8b-9d6b-5da93235720d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login Test Case 3: empty | empty",
+              "fullTitle": "Login Module - OrangeHRM Login Test Case 3: empty | empty",
+              "timedOut": null,
+              "duration": 1184,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "if (data.username) {\n  _LoginPage.default.enterUsername(data.username);\n}\nif (data.password) {\n  _LoginPage.default.enterPassword(data.password);\n}\n_LoginPage.default.clickLogin();\nif (data.valid) {\n  cy.url().should(\"include\", \"/dashboard\");\n} else {\n  if (data.username === \"\" && data.password === \"\") {\n    // No error message appears — just confirm login didn't work\n    cy.url().should(\"include\", \"/auth/login\");\n  } else {\n    _LoginPage.default.getErrorMessage().should(\"contain\", \"Invalid credentials\");\n  }\n}",
+              "err": {},
+              "uuid": "7ef62e10-3e92-4a1e-b2b8-0f0d37d8b5c1",
+              "parentUUID": "0c9d38ff-be16-4f8b-9d6b-5da93235720d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login Test Case 4: admin!@# | admin!@#",
+              "fullTitle": "Login Module - OrangeHRM Login Test Case 4: admin!@# | admin!@#",
+              "timedOut": null,
+              "duration": 2981,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "if (data.username) {\n  _LoginPage.default.enterUsername(data.username);\n}\nif (data.password) {\n  _LoginPage.default.enterPassword(data.password);\n}\n_LoginPage.default.clickLogin();\nif (data.valid) {\n  cy.url().should(\"include\", \"/dashboard\");\n} else {\n  if (data.username === \"\" && data.password === \"\") {\n    // No error message appears — just confirm login didn't work\n    cy.url().should(\"include\", \"/auth/login\");\n  } else {\n    _LoginPage.default.getErrorMessage().should(\"contain\", \"Invalid credentials\");\n  }\n}",
+              "err": {},
+              "uuid": "93900a6d-5882-4bbd-be0c-09d13c7b912f",
+              "parentUUID": "0c9d38ff-be16-4f8b-9d6b-5da93235720d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "63d5227b-4d9b-4aae-ad15-7faed9763f15",
+            "a6638ab2-8927-4e81-a4e8-c05e4472b561",
+            "7ef62e10-3e92-4a1e-b2b8-0f0d37d8b5c1",
+            "93900a6d-5882-4bbd-be0c-09d13c7b912f"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 15052,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

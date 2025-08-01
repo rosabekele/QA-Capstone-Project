@@ -1,0 +1,42 @@
+[
+  {
+    "jobTitle": "QA Engineer",
+    "vacancyName": "Junior QA",
+    "hiringManager": "Peter Anderson",
+    "numberOfPositions": "2",
+    "description": "Testing applications end-to-end",
+    "valid": true
+  },
+  {
+    "jobTitle": "Software Engineer",
+    "vacancyName": "",
+    "hiringManager": "Linda Jane",
+    "numberOfPositions": "3",
+    "description": "Fullstack developer position",
+    "valid": false
+  },
+  {
+    "jobTitle": "QA Engineer",
+    "vacancyName": "Junior QA",
+    "hiringManager": "Peter Anderson",
+    "numberOfPositions": "2",
+    "description": "Duplicate test",
+    "valid": false
+  },
+  {
+    "jobTitle": "",
+    "vacancyName": "Automation Tester",
+    "hiringManager": "",
+    "numberOfPositions": "1",
+    "description": "",
+    "valid": false
+  },
+  {
+    "jobTitle": "DevOps Engineer",
+    "vacancyName": "Cloud Pipeline Specialist",
+    "hiringManager": "Jacob Jones",
+    "numberOfPositions": "1",
+    "description": "Build and deploy CI/CD",
+    "valid": true
+  }
+]
